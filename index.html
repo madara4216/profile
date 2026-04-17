@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile card</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <article id="container" data-testid="test-profile-card">
+        <img src="./profile.jpg" alt="profile picture" class="profile-pic">
+        <h3 data-testid="test-user-name" class="user-name">Alex Wolfram</h3>
+        <p data-testid="test-user-bio" class="user-bio">Software Engineer</p>
+        <p id="time"><span data-testid="test-user-time"></span></p>
+        <nav data-testid="test-user-social-links" id="nav">
+            <ul id="list">
+                <li data-testid="test-user-social-twitter"><a href="#"><span><img src="./icons/twitter.png" alt="twitter logo"></span>Twitter</a></li>
+                <li data-testid="test-user-social-linkedin"><a href="#"><span><img src="./icons/linkedin.png" alt="linkedin logo"></span>LinkedIn</a></li>
+                <li data-testid="test-user-social-instagram"><a href="#"><span><img src="./icons/insta.png" alt="instagram logo"></span>Instagram</a></li>
+            </ul>
+        </nav>
+        <ul id="hobbies" data-testid="test-user-hobbies">
+            <li data-testid="test-user-hiking">Hiking</li>
+            <li data-testid="test-user-photography">Photography</li>
+            <li data-testid="test-user-walking">Walking in nature</li>
+        </ul>
+        <ul id="dislikes" data-testid="test-user-dislikes">
+            <li data-testid="test-user-dislikes-crowds">Crowds</li>
+            <li data-testid="test-user-dislikes-loud-noises">Loud noises</li>
+            <li data-testid="test-user-dislikes-pollution">Pollution</li>
+        </ul>
+    </article>
+    <script src="index.js"></script>
+</body>
+</html>
